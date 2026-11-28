@@ -1,0 +1,10 @@
+﻿+-------------------------+
+| Tables_in_dm_jardineria |
++-------------------------+
+| dim_cliente             |
+| dim_empleado            |
+| dim_producto            |
+| dim_tiempo              |
+| hechos_ventas           |
+| vw_ventas_efectivas     |
++-------------------------+

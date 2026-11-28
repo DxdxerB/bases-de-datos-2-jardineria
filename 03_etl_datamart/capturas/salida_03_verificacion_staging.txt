@@ -1,0 +1,40 @@
+﻿+------------------------+-----------+
+| tabla                  | registros |
++------------------------+-----------+
+| stg_oficina            |         9 |
+| stg_empleado           |        31 |
+| stg_categoria_producto |         5 |
+| stg_producto           |       276 |
+| stg_cliente            |        36 |
+| stg_pedido             |       115 |
+| stg_detalle_pedido     |       318 |
++------------------------+-----------+
++----------+------------------------------------------------------------+-----------+
+| id_regla | regla                                                      | registros |
++----------+------------------------------------------------------------+-----------+
+|        1 | Claves duplicadas en staging (copia fiel)                  |         0 |
+|        2 | Producto con categoria numerica (ID) en vez de nombre      |         1 |
+|        3 | Pedidos de un cliente que no existe                        |         5 |
+|        4 | Detalles cuyo pedido no existe                             |        21 |
+|        5 | Detalles cuyo pedido pertenece a un cliente inexistente    |        12 |
+|        6 | Clientes duplicados (mismo nombre, contacto y telefono)    |         1 |
+|        7 | Textos vacios o NULL en columnas de dimension              |        83 |
+|        8 | Textos con caracteres dañados (mojibake)                   |         3 |
+|        9 | Pedidos con fecha esperada anterior a la fecha del pedido  |         4 |
+|       10 | Pedidos Entregado sin fecha de entrega                     |         3 |
+|       11 | Pedidos con estado Rechazado (por el cliente)              |        24 |
+|       12 | Productos con precio de venta menor al del proveedor       |         0 |
+|       13 | Productos con precio de proveedor en 0 (costo desconocido) |        10 |
+|       14 | Detalles con cantidad o precio no positivo                 |         0 |
++----------+------------------------------------------------------------+-----------+
++-----------+-----------+--------------+----------------+---------------+
+| ID_pedido | estado    | fecha_pedido | fecha_esperada | fecha_entrega |
++-----------+-----------+--------------+----------------+---------------+
+|        24 | Entregado | 2009-02-07   | 2009-02-13     | NULL          |
+|        42 | Entregado | 2009-04-01   | 2009-03-04     | 2009-03-07    |
+|        43 | Rechazado | 2009-04-03   | 2009-03-04     | 2009-03-05    |
+|        44 | Entregado | 2009-04-15   | 2009-03-17     | 2009-03-17    |
+|        64 | Entregado | 2009-02-07   | 2009-02-13     | NULL          |
+|        75 | Entregado | 2009-01-24   | 2009-01-28     | NULL          |
+|        77 | Pendiente | 2009-02-07   | 2008-02-17     | NULL          |
++-----------+-----------+--------------+----------------+---------------+
