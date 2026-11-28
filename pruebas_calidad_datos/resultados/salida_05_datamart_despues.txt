@@ -1,0 +1,24 @@
+﻿+--------+--------------+-------------------------------------------------+-----------+---------+
+| codigo | dimension    | prueba                                          | hallazgos | estado  |
++--------+--------------+-------------------------------------------------+-----------+---------+
+| D01    | completitud  | Dimensiones sin textos vacios                   |         0 | APRUEBA |
+| D02    | completitud  | Costo NULL solo si el proveedor no tiene precio |         0 | APRUEBA |
+| D03    | unicidad     | Codigo de producto repetido                     |         0 | APRUEBA |
+| D04    | unicidad     | Cliente repetido (nombre y contacto)            |         0 | APRUEBA |
+| D05    | unicidad     | Linea de venta repetida (pedido + producto)     |         0 | APRUEBA |
+| D06    | integridad   | Hechos sin alguna de sus cuatro dimensiones     |         0 | APRUEBA |
+| D07    | validez      | Cantidad o precio no positivo                   |         0 | APRUEBA |
+| D08    | validez      | Estado de pedido fuera del dominio              |         0 | APRUEBA |
+| D09    | completitud  | Dias faltantes en el calendario                 |         0 | APRUEBA |
+| D10    | validez      | Textos con caracteres dañados                   |         0 | APRUEBA |
+| D11    | validez      | Nombres de producto con espacios dobles         |         0 | APRUEBA |
+| D12    | consistencia | Dimensiones con espacios junto al guion         |         0 | APRUEBA |
+| D13    | consistencia | Paises fuera del catalogo unico en español      |         0 | APRUEBA |
+| D14    | consistencia | No entregados con fecha de entrega sin marcar   |         0 | APRUEBA |
+| D15    | exactitud    | monto_venta = cantidad x precio                 |         0 | APRUEBA |
+| D16    | exactitud    | margen_bruto = monto_venta - monto_costo        |         0 | APRUEBA |
+| D17    | exactitud    | Lineas: staging = cargadas + rechazadas         |         0 | APRUEBA |
+| D18    | exactitud    | Dinero: origen = cargado + rechazado            |         0 | APRUEBA |
+| D19    | exactitud    | Clientes: staging = cargados + fusionados       |         0 | APRUEBA |
+| D20    | exactitud    | Productos y empleados completos                 |         0 | APRUEBA |
++--------+--------------+-------------------------------------------------+-----------+---------+

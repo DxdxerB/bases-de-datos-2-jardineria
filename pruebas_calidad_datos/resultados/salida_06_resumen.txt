@@ -1,0 +1,16 @@
+﻿+----------+---------+---------+---------------+---------------+
+| capa     | fase    | pruebas | sin_hallazgos | con_hallazgos |
++----------+---------+---------+---------------+---------------+
+| origen   | PERFIL  |      19 |             2 |            17 |
+| staging  | FIEL    |      16 |            16 |             0 |
+| datamart | ANTES   |      20 |            16 |             4 |
+| datamart | DESPUES |      20 |            20 |             0 |
++----------+---------+---------+---------------+---------------+
++--------+-----------------------------------------------+-------+---------+---------+-------------------------------------------+
+| codigo | prueba                                        | antes | despues | estado  | tratamiento                               |
++--------+-----------------------------------------------+-------+---------+---------+-------------------------------------------+
+| D11    | Nombres de producto con espacios dobles       |    11 |       0 | APRUEBA | Compactar los espacios                    |
+| D12    | Dimensiones con espacios junto al guion       |    41 |       0 | APRUEBA | Unificar el formato como "n-n"            |
+| D13    | Paises fuera del catalogo unico en español    |    36 |       0 | APRUEBA | Homologar los paises en ambas dimensiones |
+| D14    | No entregados con fecha de entrega sin marcar |    38 |       0 | APRUEBA | Marcar en observacion_calidad             |
++--------+-----------------------------------------------+-------+---------+---------+-------------------------------------------+

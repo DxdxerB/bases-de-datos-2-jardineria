@@ -1,0 +1,23 @@
+﻿+--------+--------------+-----------------------------------------------------+-----------+----------+
+| codigo | dimension    | prueba                                              | hallazgos | estado   |
++--------+--------------+-----------------------------------------------------+-----------+----------+
+| O01    | validez      | Producto con categoria numerica en vez de nombre    |         1 | ANOMALIA |
+| O02    | integridad   | Pedidos de un cliente que no existe                 |         5 | ANOMALIA |
+| O03    | integridad   | Lineas de detalle cuyo pedido no existe             |        21 | ANOMALIA |
+| O04    | integridad   | Pagos de un cliente que no existe                   |         1 | ANOMALIA |
+| O05    | completitud  | Pedidos sin ninguna linea de detalle                |        13 | ANOMALIA |
+| O06    | unicidad     | Clientes repetidos (nombre, contacto y telefono)    |         1 | ANOMALIA |
+| O07    | unicidad     | Numero de linea repetido dentro de un pedido        |         3 | ANOMALIA |
+| O08    | completitud  | Textos vacios o NULL en columnas de dimension       |        83 | ANOMALIA |
+| O09    | validez      | Textos con caracteres dañados                       |         3 | ANOMALIA |
+| O10    | validez      | Nombres de producto con espacios dobles             |        38 | ANOMALIA |
+| O11    | consistencia | Dimensiones de producto con espacios junto al guion |        41 | ANOMALIA |
+| O12    | consistencia | Clientes con pais en ingles (oficinas en español)   |        34 | ANOMALIA |
+| O13    | consistencia | Fecha esperada anterior a la fecha del pedido       |         4 | ANOMALIA |
+| O14    | consistencia | Fecha de entrega anterior a la fecha del pedido     |         3 | ANOMALIA |
+| O15    | completitud  | Pedidos Entregado sin fecha de entrega              |         3 | ANOMALIA |
+| O16    | consistencia | Pedidos no entregados que tienen fecha de entrega   |        16 | ANOMALIA |
+| O17    | completitud  | Productos con precio de proveedor en 0              |        10 | ANOMALIA |
+| O18    | validez      | Lineas con cantidad o precio no positivo            |         0 | OK       |
+| O19    | exactitud    | Precio de venta menor que el del proveedor          |         0 | OK       |
++--------+--------------+-----------------------------------------------------+-----------+----------+

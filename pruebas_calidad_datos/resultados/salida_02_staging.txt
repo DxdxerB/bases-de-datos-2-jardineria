@@ -1,0 +1,20 @@
+﻿+--------+--------------+--------------------------------------------------------+-----------+---------+
+| codigo | dimension    | prueba                                                 | hallazgos | estado  |
++--------+--------------+--------------------------------------------------------+-----------+---------+
+| S01    | completitud  | stg_oficina: mismos registros que el origen            |         0 | APRUEBA |
+| S02    | completitud  | stg_empleado: mismos registros que el origen           |         0 | APRUEBA |
+| S03    | completitud  | stg_categoria_producto: mismos registros que el origen |         0 | APRUEBA |
+| S04    | completitud  | stg_producto: mismos registros que el origen           |         0 | APRUEBA |
+| S05    | completitud  | stg_cliente: mismos registros que el origen            |         0 | APRUEBA |
+| S06    | completitud  | stg_pedido: mismos registros que el origen             |         0 | APRUEBA |
+| S07    | completitud  | stg_detalle_pedido: mismos registros que el origen     |         0 | APRUEBA |
+| S08    | exactitud    | stg_oficina: valores identicos al origen               |         0 | APRUEBA |
+| S09    | exactitud    | stg_empleado: valores identicos al origen              |         0 | APRUEBA |
+| S10    | exactitud    | stg_categoria_producto: valores identicos al origen    |         0 | APRUEBA |
+| S11    | exactitud    | stg_producto: valores identicos al origen              |         0 | APRUEBA |
+| S12    | exactitud    | stg_cliente: valores identicos al origen               |         0 | APRUEBA |
+| S13    | exactitud    | stg_pedido: valores identicos al origen                |         0 | APRUEBA |
+| S14    | exactitud    | stg_detalle_pedido: valores identicos al origen        |         0 | APRUEBA |
+| S15    | validez      | Tablas stg_ sin llaves primarias ni foraneas           |         0 | APRUEBA |
+| S16    | consistencia | Las anomalias del origen siguen visibles               |         0 | APRUEBA |
++--------+--------------+--------------------------------------------------------+-----------+---------+
