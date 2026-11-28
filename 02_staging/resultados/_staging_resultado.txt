@@ -1,0 +1,113 @@
++------------------------+------------------+--------------------+----------------------+--------+
+| tabla_destino          | registros_origen | registros_cargados | registros_rechazados | cuadra |
++------------------------+------------------+--------------------+----------------------+--------+
+| stg_oficina            |                9 |                  9 |                    0 | SI     |
+| stg_empleado           |               31 |                 31 |                    0 | SI     |
+| stg_categoria_producto |                5 |                  5 |                    0 | SI     |
+| stg_producto           |              276 |                276 |                    0 | SI     |
+| stg_cliente            |               36 |                 36 |                    0 | SI     |
+| stg_pedido             |              115 |                110 |                    5 | SI     |
+| stg_detalle_pedido     |              318 |                285 |                   33 | SI     |
++------------------------+------------------+--------------------+----------------------+--------+
++----------------+-----------------------------------------------+-----------+
+| tabla_origen   | motivo                                        | registros |
++----------------+-----------------------------------------------+-----------+
+| detalle_pedido | Pedido inexistente en origen                  |        21 |
+| detalle_pedido | Pedido padre rechazado (cliente inexistente)  |        12 |
+| pedido         | Cliente inexistente en origen (ID_cliente=38) |         5 |
++----------------+-----------------------------------------------+-----------+
++-------------------------------+-------------+
+| regla                         | violaciones |
++-------------------------------+-------------+
+| stg_empleado sin oficina      |           0 |
+| stg_producto sin categoria    |           0 |
+| stg_cliente sin representante |           0 |
+| stg_pedido sin cliente        |           0 |
+| stg_detalle sin pedido        |           0 |
+| stg_detalle sin producto      |           0 |
++-------------------------------+-------------+
++----------------+-----------+
+| desc_categoria | productos |
++----------------+-----------+
+| Ornamentales   |       154 |
+| Frutales       |       108 |
+| Aromáticas     |        10 |
+| Herramientas   |         4 |
++----------------+-----------+
++------------------+----------------+
+| apellido2_vacios | apellido2_null |
++------------------+----------------+
+|                0 |             16 |
++------------------+----------------+
++--------------------+------------------+
+| dimensiones_vacias | dimensiones_null |
++--------------------+------------------+
+|                  0 |               62 |
++--------------------+------------------+
++------------+----------------+--------------------+
+| ID_cliente | nombre_cliente | ID_cliente_maestro |
++------------+----------------+--------------------+
+|         11 | Lasas S.A.     |                  5 |
++------------+----------------+--------------------+
++------------------------+
+| registros_con_mojibake |
++------------------------+
+|                      0 |
++------------------------+
++-------------+---------------------------------------------+
+| ID_producto | nombre                                      |
++-------------+---------------------------------------------+
+| FR-17       | Rosal bajo 1ª -En maceta-inicio brotación   |
+| OR-144      | Wisteria Sinensis INJERTADAS DECÓ           |
++-------------+---------------------------------------------+
++------------+-----------------+
+| ID_cliente | nombre_contacto |
++------------+-----------------+
+|         31 | Fraçois         |
++------------+-----------------+
++-----------+-----------+--------------+----------------+---------------+-----------------------------------------------+
+| ID_pedido | estado    | fecha_pedido | fecha_esperada | fecha_entrega | observacion_calidad                           |
++-----------+-----------+--------------+----------------+---------------+-----------------------------------------------+
+|        24 | Entregado | 2009-02-07   | 2009-02-13     | NULL          | Pedido entregado sin fecha de entrega         |
+|        42 | Entregado | 2009-04-01   | 2009-03-04     | 2009-03-07    | Fecha esperada anterior a la fecha del pedido |
+|        43 | Rechazado | 2009-04-03   | 2009-03-04     | 2009-03-05    | Fecha esperada anterior a la fecha del pedido |
+|        44 | Entregado | 2009-04-15   | 2009-03-17     | 2009-03-17    | Fecha esperada anterior a la fecha del pedido |
+|        64 | Entregado | 2009-02-07   | 2009-02-13     | NULL          | Pedido entregado sin fecha de entrega         |
+|        75 | Entregado | 2009-01-24   | 2009-01-28     | NULL          | Pedido entregado sin fecha de entrega         |
+|        77 | Pendiente | 2009-02-07   | 2008-02-17     | NULL          | Fecha esperada anterior a la fecha del pedido |
++-----------+-----------+--------------+----------------+---------------+-----------------------------------------------+
++--------------+---------------+-----------------+
+| monto_origen | monto_cargado | monto_rechazado |
++--------------+---------------+-----------------+
+|    217738.00 |     206523.00 |        11215.00 |
++--------------+---------------+-----------------+
++-----------------+-------------------+
+| unidades_origen | unidades_cargadas |
++-----------------+-------------------+
+|            8540 |              8037 |
++-----------------+-------------------+
++---------------------------------------------+-------------------+
+| nombre                                      | unidades_vendidas |
++---------------------------------------------+-------------------+
+| Thymus Vulgaris                             |               961 |
+| Thymus Citriodra (Tomillo limón)            |               455 |
+| Rosal bajo 1ª -En maceta-inicio brotación   |               423 |
+| Petrosilium Hortense (Peregil)              |               291 |
+| Trachycarpus Fortunei                       |               279 |
++---------------------------------------------+-------------------+
++----------------+-----------------+
+| desc_categoria | total_productos |
++----------------+-----------------+
+| Ornamentales   |             154 |
+| Frutales       |             108 |
+| Aromáticas     |              10 |
+| Herramientas   |               4 |
++----------------+-----------------+
++------+-----------+
+| anio | ventas    |
++------+-----------+
+| 2008 | 112030.00 |
+| 2009 |  81311.00 |
+| 2007 |  11615.00 |
+| 2006 |   1567.00 |
++------+-----------+
